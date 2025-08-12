@@ -1,0 +1,6 @@
+images/
+train/
+val/
+xray_dataset_covid19/
+train.csv
+val.csv
